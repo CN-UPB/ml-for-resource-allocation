@@ -76,7 +76,7 @@ lxml==6.1.0
 Markdown==3.8.1
 MarkupSafe==1.1.1
 matplotlib==3.11.1
-mistune==3.3.3
+mistune==3.3.4
 modin==0.7.4
 more-itertools==7.2.0
 nanotime==0.5.2
